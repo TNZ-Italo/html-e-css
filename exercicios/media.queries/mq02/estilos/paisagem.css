@@ -8,3 +8,12 @@ body {
     background-color: burlywood;
 }
 
+nav {
+    display: block;
+}
+
+#print {
+    display: none;
+}
+
+

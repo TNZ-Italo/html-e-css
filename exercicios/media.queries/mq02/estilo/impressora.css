@@ -3,3 +3,13 @@
 nav {
     display: none;
 }
+
+#print {
+    display: block;
+
+}
+
+a {
+    color: black;
+}
+
