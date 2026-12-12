@@ -8,7 +8,7 @@
 }
 
 body, html {
-    background-color: lightgrey;
+    background-color: rgb(255, 255, 255);
     
 }
 
@@ -19,24 +19,23 @@ header > h1 {
 }
 
 #burguer {
-    background-color: rgb(63, 63, 63);
+    background-color: rgb(0, 0, 0);
     color: white;
 
     display: block;
     
     text-align: center;
+
+    margin-left: 4px;
+    margin-right: 4px;
     padding: 5px;
+    border-radius: 8px 8px 0px 0px;
 
     cursor:pointer;
 
 }
 
-#burguer:hover {
-    background-color: white;
-    color: black;
-    transition: 0.3s;
 
-}
 
 menu {
     display: none;
@@ -51,20 +50,25 @@ menu > ul {
 menu > ul > li > a {
     display: block;
     padding: 10px;
+    margin-right: 4px;
+    margin-left: 4px;
 
     text-decoration: none;
     text-align: center;
 
-    background-color: rgb(87, 87, 87);
+    background-color: rgb(0, 0, 0);
     color: white;
 
-    border-top: 2px solid rgb(158, 158, 158);
+    border-top: 2px solid rgb(255, 255, 255);
 
 }
 
+
+
 menu > ul > li > a:hover {
-    background-color: gray;
+    background-color: rgb(255, 255, 255);
     transition: .3s;
+    color: black;
 
 }
 
