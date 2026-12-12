@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+/* TODAS AS MIDIAS
+
+Typical Device Breakpoints
+-----------------------------
+Telas pequenas; até 640px
+Celulares; 640 até 768px 
+Tablets; 768 aé 1024px 
+Desktop; 1024 até 1280px
+Telas grandes; acima de 1280px
+
+*/
+
+@media screen and (min-width: 768px){
+    #burguer {
+        display: none;
+    }
+
+    menu {
+        display: block;
+    }
+
+    main {
+        width: 768px;
+    }
+}

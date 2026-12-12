@@ -74,7 +74,10 @@ menu > ul > li > a:hover {
 
 main {
     width: 90vw;
-    background-color: white;
+
+    background-color:rgba(250, 235, 215, 0.653);
+    
+    border: 2px solid black;
     margin: auto;
     padding: 10px;
     border-radius: 10px;
